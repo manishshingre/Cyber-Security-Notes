@@ -1,0 +1,242 @@
+{
+  "main": {
+    "id": "9b35015af5f72097",
+    "type": "split",
+    "children": [
+      {
+        "id": "ffcc83a570899b64",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2a2bb9ac2a3275f5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Capstone 5.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Capstone 5"
+            }
+          },
+          {
+            "id": "1b4a41a716d6ae9b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "CVE-2019-1388.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CVE-2019-1388"
+            }
+          },
+          {
+            "id": "68f94be1d0167a4e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Capstone 5.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Capstone 5"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9170ef1665c9e687",
+    "type": "split",
+    "children": [
+      {
+        "id": "16bdc3e1662d59cc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "aa27d216580f586f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "97c7f71b0fbf17aa",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "hashcat",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "7c244dfd412fbd99",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "6270dcbf02cb5526",
+    "type": "split",
+    "children": [
+      {
+        "id": "4ed13f4f27d658f5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8ac51fb0474e3d7c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Capstone 5.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Capstone 5"
+            }
+          },
+          {
+            "id": "633a953185927b26",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Capstone 5.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Capstone 5"
+            }
+          },
+          {
+            "id": "7090dcbe3ba0ee65",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "ba1b76af08a85449",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Enumeration.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Enumeration"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "68f94be1d0167a4e",
+  "lastOpenFiles": [
+    "Escalation via Runas.md",
+    "Capstone 3.md",
+    "CVE-2019-1388.md",
+    "Capstone 5.md",
+    "Images combined/Pasted image 20250506071110.png",
+    "Images combined/Pasted image 20250505235248.png",
+    "Capstone 4.md",
+    "Capstone 2.md",
+    "Images combined/Pasted image 20250506075936.png",
+    "Images combined/Pasted image 20250506075535.png",
+    "Images combined/Pasted image 20250506071427.png",
+    "Escalation via regsvc(registry service) ACL.md",
+    "Escalation via Unquoted Service Paths.md",
+    "Cheatsheets.md",
+    "Capstone 1.md",
+    "Enumeration.md",
+    "Potato Attacks.md",
+    "Kernel Exploits.md",
+    "Escalation via Unquoted Service Paths 2.md",
+    "Escalation via binary path (service permissions).md",
+    "Escalation via AutoRun.md",
+    "Images combined/Pasted image 20250504234058.png",
+    "Escalation via Executable Files.md",
+    "Escalation via DLL Hijacking.md",
+    "Images combined/Pasted image 20250505005045.png",
+    "Escalation via Startup Applications.md",
+    "Escalation via AlwaysInstallElevated.md",
+    "Images combined/Pasted image 20250505000507.png",
+    "Impersonation Attacks.md",
+    "Escalation via WSL.md",
+    "Escalation via Stored Passwords.md",
+    "Images combined/Pasted image 20250504235311.png",
+    "powwerup.md",
+    "powerup.md",
+    "Escalation.md",
+    "Images combined/Pasted image 20250426120547.png",
+    "Images combined",
+    "Enumeration"
+  ]
+}

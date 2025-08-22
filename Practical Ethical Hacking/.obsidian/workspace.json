@@ -1,0 +1,224 @@
+{
+  "main": {
+    "id": "6ba1e74132ca8be6",
+    "type": "split",
+    "children": [
+      {
+        "id": "fe2539ec435f0bad",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "60c544be1996c692",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Active Directory/Post Compromise AD Enumeration.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Post Compromise AD Enumeration"
+            }
+          },
+          {
+            "id": "b6c3f10c12612a1f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Active Directory/Post Compromise AD Enumeration.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Post Compromise AD Enumeration"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "428029939d982ce7",
+    "type": "split",
+    "children": [
+      {
+        "id": "fa0607dbee1a4406",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0a61d8ec08310da9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "d8bf060bad06c905",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1d460f4ef8756bba",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8fa35d1ce890d7e9",
+    "type": "split",
+    "children": [
+      {
+        "id": "21b8fee22c236ce1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b491053209aa2060",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Passive Reconnaissance.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Passive Reconnaissance"
+            }
+          },
+          {
+            "id": "486eae7ea48acd4b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Passive Reconnaissance.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Passive Reconnaissance"
+            }
+          },
+          {
+            "id": "0b038d45e2a57cff",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cda6e3722d4206bc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Untitled.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Untitled"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "b6c3f10c12612a1f",
+  "lastOpenFiles": [
+    "Active Directory/Initial Attack Vectors - SMB Relay Attacks.md",
+    "Active Directory/Initial Attack Vectors - LLMNR Poisoning.md",
+    "Images/Pasted image 20250327082434.png",
+    "Images/Pasted image 20250413202110.png",
+    "Images/Pasted image 20250420123352.png",
+    "Web Application Pentesting/Insecure File Upload.md",
+    "Images",
+    "Web Application Pentesting/XXE - XML External Entities Injection.md",
+    "Web Application Pentesting/XSS - Cross Site scripting.md",
+    "Web Application Pentesting/SQL Injection.md",
+    "Web Application Pentesting/IDOR - Insecure Direct Object Reference.md",
+    "Web Application Pentesting/Attacking Authentication.md",
+    "Web Application Pentesting/Capstone.md",
+    "Web Application Pentesting/Command Injection.md",
+    "Pass Attacks.md",
+    "Passive Reconnaissance.md",
+    "POST Exploitation.md",
+    "Active Directory/Post Compromise AD Enumeration.md",
+    "Images/Pasted image 20250421081706.png",
+    "Images/Pasted image 20250406205259.png",
+    "Active Directory/Gaining shell access.md",
+    "Cheatsheets.md",
+    "Active Directory/Active Directory Overview.md",
+    "Images/Pasted image 20250420145517.png",
+    "Images/Pasted image 20250420191845.png",
+    "Active Directory/Passback Attacks.md",
+    "Images/Pasted image 20250420233311.png",
+    "Active Directory/IPv6 Attacks.md",
+    "Images/Pasted image 20250420205018.png",
+    "Images/Pasted image 20250420192243.png",
+    "Active Directory",
+    "Web Application Pentesting",
+    "Insecure file upload.md",
+    "Welcome.md"
+  ]
+}

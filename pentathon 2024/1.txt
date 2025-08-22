@@ -1,0 +1,15 @@
+arm-elf-objcopy -O binary [elf-input-file] [binary-output-file]
+
+05 02 01 49 65 32
+05 02 01 73 FF 8A
+05 02 01 49 FA B0
+05 02 01 73 8A FF
+05 02 01 73 8C FF
+05 02 01 73 85 BD
+05 02 01 49 85 BD
+05 02 01 49 B0 FF
+
+flag{05-02-01-49-85-BD}
+
+
+581-216-529-88-395-429
